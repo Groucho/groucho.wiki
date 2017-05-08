@@ -6,8 +6,7 @@
 You can allow some user properties to be dynamically controlled and updated through favorites.
 
 ```javascript 
-groucho.config.favorites = [
-  {
+groucho.config.favorites = [{
     userProperty: 'genre',
     favoritesKey: 'music_genre',
     overwrite: true
@@ -15,8 +14,7 @@ groucho.config.favorites = [
     userProperty: 'role',
     favoritesKey: 'audience_type',
     overwrite: false
-  }
-];
+}];
 ```
 
 ## Personalization
@@ -29,13 +27,11 @@ groucho.config.favorites = [
 ...
 
 ```javascript 
-groucho.config.overrides = [
-  {
+groucho.config.overrides = [{
     parameter: 'music',
     userProperty: 'user.genre'
   }, {
     parameter: 'campaign',
     userProperty: 'campaign'
-  }
-];
+}];
 ```
