@@ -5,6 +5,8 @@
 -----
 _NEW DOCS_
 
+## Favorites
+
 ### Managed Favorites
 Force some user properties to be dynamically controlled by tag favorites, based on user behavior.  You'll need to specifically call out which user properties can be updated this way and from which favorites.
 
