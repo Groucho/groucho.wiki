@@ -2,6 +2,9 @@
 - _Moving [markdown file](https://github.com/tableau-mkt/groucho/blob/master/DOCS.md) to wiki page(s)._
 - Adding details for [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
 
+-----
+_NEW DOCS_
+
 ### Managed Favorites
 Force some user properties to be dynamically controlled by tag favorites, based on user behavior.  You'll need to specifically call out which user properties can be updated this way and from which favorites.
 
