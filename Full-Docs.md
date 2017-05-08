@@ -21,7 +21,12 @@ groucho.config.favorites = [{
 ...
 
 ### Page Adjustments
-...
+```html
+<section data-groucho-pane="user.genre" class="hidden">
+  <span data-groucho="pop">Gaga</span>
+  <span data-groucho="rock">Zeppelin</span>
+</section>
+```
 
 ### Param Overrides
 ...
