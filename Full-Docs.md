@@ -3,8 +3,9 @@
 - Adding details for [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
 
 ### Managed Favorites
-Force some user properties to be dynamically controlled by tag favorites, based on user behavior.
+Force some user properties to be dynamically controlled by tag favorites, based on user behavior.  You'll need to specifically call out which user properties can be updated this way and from which favorites.
 
+#### Examples
 ```javascript 
 groucho.config.favorites = [{
     userProperty: 'user.genre',
@@ -16,6 +17,8 @@ groucho.config.favorites = [{
     overwrite: false
 }];
 ```
+
+#### Details
 - **userProperty** - localStorage value to adjust automatically.
 - **favoritesKey** - Tag vocabulary to discover favorites.
 - **overwrite** - Should favorites overwrite existing values (used if value can be set by user).
