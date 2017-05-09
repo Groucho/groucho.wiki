@@ -8,7 +8,7 @@ _NEW DOCS_
 ## Favorites
 
 ### Managed Favorites
-Force some user properties to be dynamically controlled by tag favorites, based on user behavior.  You'll need to specifically call out which user properties can be updated this way and from which favorites.
+Force some user properties to be dynamically controlled by user behavior tracking of hits to taxonomy tagged pages. You'll need to specifically call out which user properties can be updated this way and by which favorites.
 
 #### Examples
 ```javascript 
@@ -50,10 +50,11 @@ Groucho will find panes and process each element with a `groucho` data attribute
 _Note: The markup allows for both initially hidden and initially shown panes and elements. It's recommended to include a CSS rule like `[data-groucho-pane].hidden { visibility:hidden }` as this library is purely JS._
 
 ### Param Overrides
-Force specific user preference personalization with URL param overrides.  This allows ensuring specific page behavior regardless of user values as well as adjusting pages when the user has no preferences yet.
+Force specific user preference personalization with URL param overrides.  This allows ensuring specific page element visibility regardless of user values, as well as adjusting pages when the no user preferences exist yet.
 
+### Example URL
 ```
-example.com?music=pop&campaign=summer
+http://www.example.com/my-page?music=pop&campaign=summer
 ```
 
 ### Example Configuration
