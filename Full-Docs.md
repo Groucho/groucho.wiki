@@ -28,17 +28,27 @@ groucho.config.favorites = [{
 - **favoritesKey** - Tag vocabulary to discover favorites.
 - **overwrite** - Should favorites overwrite existing values (used if value can be set by user).
 
-## Personalization
 
-### Page Adjustments
+## Personalization
+You can easily filter and/or reveal content based on each users' personal preferences.  You'll need to create groucho panes and user data attributes to indicate which items correspond to which user values.
+
+### Example Adjustments
 ```html
 <section data-groucho-pane="user.genre" class="hidden">
-  <span data-groucho="pop">Gaga</span>
-  <span data-groucho="rock">Zeppelin</span>
+  <span data-groucho-pref="pop">Gaga</span>
+  <span data-groucho-pref="rock">Zeppelin</span>
 </section>
 ```
+_The markup allows for both initially hidden and initially shown panes and elements._
 
 ### Param Overrides
+Force specific user preference personalization with URL param overrides.  This allows ensuring specific page behavior regardless of user values as well as adjusting pages when the user has no preferences yet.
+
+```
+example.com?music=pop&campaign=summer
+```
+
+### Example Configuration
 ```javascript 
 groucho.config.overrides = [{
     parameter: 'music',
