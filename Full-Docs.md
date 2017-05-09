@@ -39,7 +39,15 @@ You can easily filter and/or reveal content based on each users' personal prefer
   <span data-groucho-pref="rock">Zeppelin</span>
 </section>
 ```
-_The markup allows for both initially hidden and initially shown panes and elements._
+```html
+<div data-groucho-pane="user.leadStatus" class="hidden">
+  <a href="/order-history" data-groucho-pref="customer">Past Orders</a>
+</div>
+```
+
+Groucho will find panes and process each element with a `groucho-pref` data attribute. You are essentially referencing localStorage values to choose what's visible.
+
+_Note: The markup allows for both initially hidden and initially shown panes and elements._
 
 ### Param Overrides
 Force specific user preference personalization with URL param overrides.  This allows ensuring specific page behavior regardless of user values as well as adjusting pages when the user has no preferences yet.
