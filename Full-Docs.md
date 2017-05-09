@@ -3,7 +3,9 @@
 - Adding details for [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
 
 -----
-_NEW DOCS_
+_[EXISTING FULL DOCS](https://github.com/tableau-mkt/groucho/blob/master/DOCS.md)_
+
+_NEW DOCS BELOW_
 
 ## Favorites
 
