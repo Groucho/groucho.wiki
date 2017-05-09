@@ -10,7 +10,7 @@ _NEW DOCS_
 ### Managed Favorites
 Force some user properties to be dynamically controlled by user behavior tracking of hits to taxonomy tagged pages. You'll need to specifically call out which user properties can be updated this way and by which favorites.
 
-#### Examples
+#### Example Configuration
 ```javascript 
 groucho.config.favorites = [{
     userProperty: 'user.genre',
