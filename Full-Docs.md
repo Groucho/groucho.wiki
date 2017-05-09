@@ -45,7 +45,7 @@ You can easily filter and/or reveal content based on each users' personal prefer
 </div>
 ```
 
-Groucho will find panes and process each element with a `groucho-pref` data attribute. You are essentially referencing localStorage values to choose what's visible.
+Groucho will find panes and process each element with a `groucho` data attribute. You are essentially referencing localStorage values to choose what's visible.
 
 _Note: The markup allows for both initially hidden and initially shown panes and elements. It's recommended to include a CSS rule like `[data-groucho-pane].hidden { visibility:hidden }` as this library is purely JS._
 
