@@ -35,13 +35,13 @@ You can easily filter and/or reveal content based on each users' personal prefer
 ### Example Adjustments
 ```html
 <section data-groucho-pane="user.genre" class="hidden">
-  <span data-groucho-pref="pop">Gaga</span>
-  <span data-groucho-pref="rock">Zeppelin</span>
+  <span data-groucho="pop">Gaga</span>
+  <span data-groucho="rock">Zeppelin</span>
 </section>
 ```
 ```html
 <div data-groucho-pane="user.leadStatus" class="hidden">
-  <a href="/order-history" data-groucho-pref="customer">Past Orders</a>
+  <a href="/order-history" data-groucho="customer">Past Orders</a>
 </div>
 ```
 
