@@ -47,7 +47,7 @@ You can easily filter and/or reveal content based on each users' personal prefer
 
 Groucho will find panes and process each element with a `groucho-pref` data attribute. You are essentially referencing localStorage values to choose what's visible.
 
-_Note: The markup allows for both initially hidden and initially shown panes and elements. It's recommended to include a CSS rule like `[data-groucho-pane].hidden { display:none }` as this library is purely JS._
+_Note: The markup allows for both initially hidden and initially shown panes and elements. It's recommended to include a CSS rule like `[data-groucho-pane].hidden { visibility:hidden }` as this library is purely JS._
 
 ### Param Overrides
 Force specific user preference personalization with URL param overrides.  This allows ensuring specific page behavior regardless of user values as well as adjusting pages when the user has no preferences yet.
