@@ -1,11 +1,11 @@
-### Work In Progress, NOT YET ACCURATE
-- _Moving [markdown file](https://github.com/tableau-mkt/groucho/blob/master/DOCS.md) to wiki page(s)._
-- Adding details for [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
+## _[EXISTING FULL DOCS](https://github.com/tableau-mkt/groucho/blob/master/DOCS.md)_
 
 -----
-_[EXISTING FULL DOCS](https://github.com/tableau-mkt/groucho/blob/master/DOCS.md)_
 
-_NEW DOCS BELOW_
+### _Proposed new docs below..._
+Adding details for [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
+
+-----
 
 ## Favorites
 
