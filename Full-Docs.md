@@ -74,5 +74,5 @@ groucho.config.adjust = [{
 
 Discover how many pages a user has visited on your site.
 ```javascript
-var totalClicks = groucho.getActivities('browsing').length;
+var pageCount = groucho.getActivities('browsing').length;
 ```
