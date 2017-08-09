@@ -3,7 +3,7 @@
 -----
 
 ### _Proposed new docs below..._
-Adding details for [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
+Adding details for un-merged [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
 
 -----
 
