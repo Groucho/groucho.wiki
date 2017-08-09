@@ -1,8 +1,9 @@
 ## _[EXISTING FULL DOCS](https://github.com/tableau-mkt/groucho/blob/master/DOCS.md)_
 
 -----
+-----
 
-### _Proposed new docs below..._
+### _Proposed new doc additions below..._
 Adding details for un-merged [personalization PR](https://github.com/tableau-mkt/groucho/pull/31).
 
 -----
@@ -67,4 +68,9 @@ groucho.config.adjust = [{
     userProperty: 'user.leadSource'
     urlParameter: 'utm_campaign',
 }];
+```
+
+## Quick Wins
+```javascript
+groucho.getActivities('browsing').length
 ```
