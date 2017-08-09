@@ -74,5 +74,5 @@ groucho.config.adjust = [{
 
 Discover how many clicks a user has done on your site.
 ```javascript
-groucho.getActivities('browsing').length
+var totalClicks = groucho.getActivities('browsing').length;
 ```
