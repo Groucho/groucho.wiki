@@ -71,6 +71,8 @@ groucho.config.adjust = [{
 ```
 
 ## Quick Wins
+
+Discover how many clicks a user has done on your site.
 ```javascript
 groucho.getActivities('browsing').length
 ```
