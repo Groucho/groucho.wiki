@@ -72,7 +72,7 @@ groucho.config.adjust = [{
 
 ## Quick Wins
 
-Discover how many clicks a user has done on your site.
+Discover how many pages a user has visited on your site.
 ```javascript
 var totalClicks = groucho.getActivities('browsing').length;
 ```
