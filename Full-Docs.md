@@ -33,40 +33,70 @@ groucho.config.favorites = [{
 
 
 ## Personalization / Adjustment
-You can easily filter and/or reveal content based on each users' personal preferences. You are essentially referencing localStorage values to choose what's visible.  Use markup to denote Groucho adjustment panes and which user properties (or params) to check. Mark variations corresponding user (or param) values.
+You can easily filter and/or reveal content based on each users' personal preferences. You are essentially referencing localStorage values to choose what's visible.  Use markup to denote Groucho "adjustment panes" and which user properties (or params) to check. Mark variations corresponding user (or param) values.
+
+Groucho will find adjustment panes on the page and process each element with the appropriate `groucho` data attribute.
+
+### Example Configuration
+```javascript
+groucho.config.adjust = [{
+  dataAttribute: 'groucho-org-size',
+  userProperty: 'user.orgSize',
+  paramOverride: 'utm_orgsize',
+  helperCallback: Tabia.personal.orgTermId,
+}];
+```
 
 ### Example Adjustments
-Wrapper around several variations...
 ```html
-<section data-groucho-adjust="user.genre">
-  <span data-groucho-variant="pop">Gaga</span>
-  <span data-groucho-variant="rock">Zeppelin</span>
-</section>
+<span data-groucho-org-size="enterprise">Special Tag Line</span>
+<span data-groucho-org-size="default">Standard Tag Line</span>
 ```
-```html
-<a data-groucho-adjust="user.leadStatus" data-groucho-variant="customer" href="/order-history">Past Orders</a>
+Selected by both...
+```
+/my-page?utm_orgsize=enterprise
+```
+...and...
+```javascript
+groucho.userSet({orgSize: 123});
 ```
 
-Groucho will find adjustment panes and process each element with a `groucho` data attribute.
+You might also choose to avoid revealing one item based on some user status.  The config might be...
+```javascript
+groucho.config.adjust = [{
+  dataAttribute: 'groucho-customer',
+  userProperty: 'user.customer'
+}];
+```
+The markup would look like this...
+```html
+<a data-groucho-customer="true" href="/order-history">Past Orders</a>
+```
 
-_Note: The markup allows for both initially hidden and initially shown panes and elements. It's recommended to include a CSS rule like `[data-groucho-adjust].hidden { visibility:hidden }` as this library is purely JS._  Using visibility vs display is preferred to avoid reflow as data is discovered.
+_Note: The Groucho library will hide personalization elements on page load, but it's recommended to include a CSS rule because this library is purely JS.
+```css
+[data-groucho-myattribute], [data-groucho-myotherattribute] { visibility:hidden }
+```
+Using visibility vs display is preferred to avoid reflow as data is discovered.
 
 ### Param Overrides
-Force specific user preference personalization with URL param overrides.  This allows ensuring specific page element visibility regardless of user values, as well as adjusting pages when the no user preferences exist yet.
+Force specific user preference personalization with URL param overrides.  This allows ensuring specific page element visibility regardless of user values, as well as adjusting pages when the no user preferences exist yet.  The main use-case for this is marketing or transactional emails where a preference is known in another system or a segment is being targetted for communcation.
 
 ### Example URL
 ```
-http://www.example.com/my-page?music=pop&campaign=summer
+http://www.example.com/my-page?music=pop&utm_campaign=summer
 ```
 
 ### Example Configuration
 ```javascript 
 groucho.config.adjust = [{
-    userProperty: 'user.genre',
-    urlParameter: 'utm_genre',
+    dataAttribute: 'groucho-music-genre',
+    userProperty: 'user.genre'
+    paramOverride: 'music',
   }, {
+    dataAttribute: 'groucho-lead-source',
     userProperty: 'user.leadSource'
-    urlParameter: 'utm_campaign',
+    paramOverride: 'utm_campaign',
 }];
 ```
 
