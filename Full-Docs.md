@@ -75,9 +75,11 @@ The markup would look like this...
 <a data-groucho-customer="true" href="/order-history">Past Orders</a>
 ```
 
-_Note: The Groucho library will hide personalization elements on page load, but it's recommended to include a CSS rule because this library is purely JS.
+_**Note:** The Groucho library will hide personalization elements on page load, but it's recommended to include a CSS rule because this library is purely JS._
 ```css
-[data-groucho-myattribute], [data-groucho-myotherattribute] { visibility:hidden }
+[data-groucho-myattribute], [data-groucho-myotherattribute] {
+  visibility:hidden
+}
 ```
 Using visibility vs display is preferred to avoid reflow as data is discovered.
 
