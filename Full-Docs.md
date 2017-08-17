@@ -37,7 +37,7 @@ You can easily filter and/or reveal content based on each users' personal prefer
 
 Groucho will find adjustment panes on the page and process each element with the appropriate `groucho` data attribute.
 
-### Example Configuration
+#### Example Configuration
 ```javascript
 groucho.config.adjust = [{
   dataAttribute: 'groucho-region',
@@ -47,7 +47,7 @@ groucho.config.adjust = [{
 }];
 ```
 
-### Example Adjustments
+#### Example Adjustments
 ```html
 <span data-groucho-region="north-america">Self-Important Tag Line</span>
 <span data-groucho-region="europe">Multicultural Tag Line</span>
@@ -86,12 +86,12 @@ Using visibility vs display is preferred to avoid reflow as data is discovered.
 ### Param Overrides
 Force specific user preference personalization with URL param overrides.  This allows ensuring specific page element visibility regardless of user values, as well as adjusting pages when the no user preferences exist yet.  The main use-case for this is marketing or transactional emails where a preference is known in another system or a segment is being targetted for communcation.
 
-### Example URL
+#### Example URL
 ```
 http://www.example.com/my-page?music=pop&utm_campaign=summer
 ```
 
-### Example Configuration
+#### Example Configuration
 ```javascript 
 groucho.config.adjust = [{
     dataAttribute: 'groucho-music-genre',
