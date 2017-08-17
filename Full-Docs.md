@@ -56,11 +56,11 @@ groucho.config.adjust = [{
 ```
 Selected by both...
 ```
-/my-page?utm_orgsize=enterprise
+/my-page?utm_region=123
 ```
 ...and...
 ```javascript
-groucho.userSet({orgSize: 123});
+groucho.userSet({region: 123});
 ```
 
 You might also choose to avoid revealing one item based on some user status.  The config might be...
