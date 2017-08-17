@@ -40,17 +40,19 @@ Groucho will find adjustment panes on the page and process each element with the
 ### Example Configuration
 ```javascript
 groucho.config.adjust = [{
-  dataAttribute: 'groucho-org-size',
-  userProperty: 'user.orgSize',
-  paramOverride: 'utm_orgsize',
-  helperCallback: Tabia.personal.orgTermId,
+  dataAttribute: 'groucho-region',
+  userProperty: 'user.region',
+  paramOverride: 'utm_region',
+  helperCallback: Tabia.personal.regionCodeToName,
 }];
 ```
 
 ### Example Adjustments
 ```html
-<span data-groucho-org-size="enterprise">Special Tag Line</span>
-<span data-groucho-org-size="default">Standard Tag Line</span>
+<span data-groucho-region="north-america">Self-Important Tag Line</span>
+<span data-groucho-region="europe">Multicultural Tag Line</span>
+<span data-groucho-region="APAC">Appropriate Tag Line</span>
+<span data-groucho-region="default">Standard Tag Line</span>
 ```
 Selected by both...
 ```
