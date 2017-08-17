@@ -43,7 +43,7 @@ groucho.config.adjust = [{
   dataAttribute: 'groucho-region',
   userProperty: 'user.region',
   paramOverride: 'utm_region',
-  helperCallback: Tabia.personal.regionCodeToName,
+  helperCallback: myNameSpace.regionCodeToName,
 }];
 ```
 
